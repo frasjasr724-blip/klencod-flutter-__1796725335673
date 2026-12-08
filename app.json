@@ -1,0 +1,5 @@
+{
+  "name": "App",
+  "displayName": "لايت موشن",
+  "android": {"packageName": "com.example.myapp"}
+}
